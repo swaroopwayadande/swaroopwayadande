@@ -2,7 +2,7 @@
 
 # `> ACCESS GRANTED_`
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2500&pause=1000&color=00FF41&center=true&vCenter=true&width=600&lines=Hello%2C+I'm+Swaroop+%F0%9F%91%8B;Application+Security+Enthusiast;Ethical+Hacking+%7C+Web+Pentesting;Think+Like+An+Attacker.+Defend+Like+A+Guardian."/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2500&pause=1000&color=00FF41&center=true&vCenter=true&width=600&lines=Hello%2C+I'm+Swaroop+%F0%9F%91%8B;Application+Security+Enthusiast;Ethical+Hacking+%7C+Web+Pentesting;"/>
 
 <img src="https://img.shields.io/badge/STATUS-ONLINE-00FF41?style=for-the-badge&labelColor=0D1117"/>
 
